@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Annisa Savira 💌</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: 'Segoe UI', 'Poppins', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 50%, #fbc2eb 100%);
+    display: flex; align-items: center; justify-content: center;
+    overflow-x: hidden; padding: 20px; position: relative;
+  }
+  .heart {
+    position: fixed; top:-10vh; color:#ff4d6d;
+    font-size: 22px; animation: fall linear infinite;
+    z-index: 0; opacity: 0.7; pointer-events: none;
+  }
+  @keyframes fall { to { transform: translateY(110vh) rotate(360deg); } }
+  .card {
+    position: relative; z-index: 2;
+    background: rgba(255,255,255,0.85); backdrop-filter: blur(10px);
+    border-radius: 28px; padding: 38px 30px;
+    max-width: 460px; width: 100%;
+    box-shadow: 0 20px 50px rgba(255,77,109,0.3);
+    text-align: center; border: 2px solid #fff;
+    animation: muncul 1s ease;
+  }
+  @keyframes muncul {
+    from { opacity:0; transform: translateY(30px) scale(0.95); }
+    to { opacity:1; transform: translateY(0) scale(1); }
+  }
+  .nama {
+    font-size: 1.9rem; font-weight: 800;
+    background: linear-gradient(90deg,#ff4d6d,#c9184a,#ff758f);
+    -webkit-background-clip: text; background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 18px; letter-spacing: 1px; margin-top: 4px;
+  }
+
+  /* Teks panjang gaya anak SMP */
+  .lirik {
+    font-size: 0.92rem; color:#6a1b3d;
+    line-height: 1.75; text-align: left;
+    margin-bottom: 22px;
+    background: #fff5f8;
+    border-radius: 16px;
+    padding: 18px 18px;
+    border: 1px solid #ffd6e0;
+    max-height: 280px;
+    overflow-y: auto;
+  }
+  .lirik p { margin-bottom: 12px; }
+  .lirik p:last-child { margin-bottom: 0; }
+  .lirik .sorot { color:#c9184a; font-weight:700; }
+
+  .player {
+    background: #fff0f3; border-radius: 16px;
+    padding: 16px; margin-bottom: 22px; border: 1.5px solid #ffb3c1;
+  }
+  .player-title { font-size: .8rem; color:#a4133c; font-weight:600; margin-bottom:10px; }
+  .controls { display:flex; align-items:center; gap:12px; }
+  .play-btn {
+    width: 52px; height:52px; border-radius:50%; border:none; cursor:pointer;
+    flex-shrink:0; background: linear-gradient(135deg,#ff4d6d,#c9184a);
+    color:#fff; font-size:1.3rem; display:flex; align-items:center; justify-content:center;
+    box-shadow: 0 6px 15px rgba(201,24,74,.4); transition: transform .15s;
+  }
+  .play-btn:hover { transform: scale(1.08); }
+  .timeline { flex:1; }
+  .bar {
+    height: 8px; background:#ffd6e0; border-radius: 10px;
+    cursor: pointer; position: relative; overflow: visible;
+  }
+  .progress {
+    height:100%; width:0%; border-radius:10px;
+    background: linear-gradient(90deg,#ff4d6d,#ff758f);
+    transition: width .1s linear; position:relative;
+  }
+  .progress::after {
+    content:''; position:absolute; right:-6px; top:50%; transform: translateY(-50%);
+    width:14px; height:14px; border-radius:50%;
+    background:#c9184a; border:2px solid #fff; box-shadow: 0 2px 6px rgba(0,0,0,.2);
+  }
+  .times {
+    display:flex; justify-content:space-between; font-size:.75rem;
+    color:#a4133c; margin-top:6px; font-variant-numeric: tabular-nums;
+  }
+  .area-tombol {
+    display: flex; flex-direction: column; align-items: center;
+    gap: 12px; margin-top: 6px;
+  }
+  .btn-jadian {
+    background: linear-gradient(135deg,#ff4d6d,#c9184a);
+    color:#fff; border:none; padding: 15px 32px;
+    font-size: 1.05rem; font-weight:700; border-radius: 50px;
+    cursor:pointer; width:100%;
+    box-shadow: 0 10px 25px rgba(201,24,74,.45);
+    transition: all .25s; animation: pulse 1.6s infinite;
+  }
+  @keyframes pulse { 0%,100%{transform:scale(1);} 50%{transform:scale(1.04);} }
+  .btn-jadian:hover { transform: scale(1.07); }
+  .foot { font-size:.7rem; color:#c48a9c; margin-top: 16px; }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="nama">ANNISA SAVIRA</div>
+
+  <!-- TEKS PANJANG GAYA ANAK SMP -->
+  <div class="lirik" id="lirik">
+    <p>Annisa Savira, aku sebenernya bingung mau mulai dari mana. Tapi yang pasti, <span class="sorot">sejak kenal kamu, hari-hariku jadi beda</span>. Dulu biasa aja, sekarang tiap hari nungguin chat kamu. Kamu tuh kayak sinyal WiFi di sekolah, kalau nggak ada kamu rasanya sinyal hidupku hilang. Hehehe.</p>
+    <p>Aku suka kamu karena kamu <span class="sorot">nggak sok-sokan</span>. Kamu ya kamu, apa adanya. Kalau ketawa ya lepas, kalau marah ya keliatan, kalau sedih ya nggak bisa bohongin. Aku suka cara kamu <span class="sorot">peduli</span> sama temen-temen, suka nanya “udah makan belum?”, suka ngingetin biar nggak telat. Hal-hal kecil kayak gitu yang bikin aku makin suka.</p>
+    <p>Aku juga suka hal-hal receh tentang kamu. Cara kamu <span class="sorot">nunduk</span> kalau lagi malu, cara kamu <span class="sorot">ngerutin dahi</span> kalau lagi mikir PR, cara kamu <span class="sorot">ngambek</span> kalau aku telat bales chat, dan cara kamu ketawa cengengesan kalau ada yang lucu. Semua itu nggak bikin kamu jelek, malah bikin kamu <span class="sorot">unik dan susah dilupain</span>.</p>
+    <p>Aku nggak ngarep kamu sempurna, karena aku juga nggak sempurna. Aku cuma pengen <span class="sorot">ada di samping kamu</span>, nemenin kamu waktu seneng, ngehibur kamu waktu sedih, dan jagain senyum kamu biar nggak hilang. Kalau kamu izinin, aku mau jadi orang yang <span class="sorot">pertama kamu cari</span> kalau ada masalah, dan orang yang <span class="sorot">terakhir kamu chat</span> sebelum tidur. Aku janji bakal jaga kamu, Annisa Savira. Boleh kan? ❤️</p>
+  </div>
+
+  <!-- PLAYER -->
+  <div class="player">
+    <div class="player-title">🎵 Musik buat kamu 🎶</div>
+    <div class="controls">
+      <button class="play-btn" id="playBtn" aria-label="Play">▶</button>
+      <div class="timeline">
+        <div class="bar" id="bar">
+          <div class="progress" id="progress"></div>
+        </div>
+        <div class="times">
+          <span id="waktuSekarang">0:00</span>
+          <span id="durasi">0:00</span>
+        </div>
+      </div>
+    </div>
+    <audio id="audioKu" preload="metadata"
+      src="https://faint-amethyst-qsefsuer.edgeone.dev"></audio>
+  </div>
+
+  <div class="area-tombol">
+    <button class="btn-jadian" id="btnMau">Mau nggak jadi pacarku, Annisa? 💘</button>
+  </div>
+
+  <div class="foot">Dibuat khusus dengan ❤️ untuk Annisa Savira</div>
+</div>
+
+<script>
+/* ============ HATI ============ */
+function buatHati() {
+  const h = document.createElement('div');
+  h.className = 'heart';
+  h.textContent = ['❤','💖','💕','💗','💓'][Math.floor(Math.random()*5)];
+  h.style.left = Math.random()*100 + 'vw';
+  h.style.animationDuration = (5 + Math.random()*6) + 's';
+  h.style.fontSize = (14 + Math.random()*22) + 'px';
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(), 12000);
+}
+setInterval(buatHati, 500);
+
+/* ============ PLAYER ============ */
+const audio = document.getElementById('audioKu');
+const playBtn = document.getElementById('playBtn');
+const progressEl = document.getElementById('progress');
+const barEl = document.getElementById('bar');
+const waktuSekarangEl = document.getElementById('waktuSekarang');
+const durasiEl = document.getElementById('durasi');
+
+function formatWaktu(detik) {
+  if (!isFinite(detik)) return '0:00';
+  detik = Math.max(0, Math.floor(detik));
+  const m = Math.floor(detik / 60);
+  const s = detik % 60;
+  return m + ':' + (s < 10 ? '0' : '') + s;
+}
+
+audio.addEventListener('loadedmetadata', () => {
+  durasiEl.textContent = formatWaktu(audio.duration);
+});
+audio.addEventListener('durationchange', () => {
+  durasiEl.textContent = formatWaktu(audio.duration);
+});
+audio.addEventListener('timeupdate', () => {
+  if (audio.duration && isFinite(audio.duration)) {
+    const persen = (audio.currentTime / audio.duration) * 100;
+    progressEl.style.width = persen + '%';
+    waktuSekarangEl.textContent = formatWaktu(audio.currentTime);
+  }
+});
+audio.addEventListener('error', () => {
+  durasiEl.textContent = '0:00';
+});
+
+playBtn.addEventListener('click', () => {
+  if (audio.paused) {
+    audio.play().then(() => { playBtn.textContent = '⏸'; })
+      .catch(err => alert('Musik gagal diputar: ' + err.message));
+  } else {
+    audio.pause();
+    playBtn.textContent = '▶';
+  }
+});
+audio.addEventListener('ended', () => {
+  playBtn.textContent = '▶';
+  progressEl.style.width = '0%';
+  waktuSekarangEl.textContent = '0:00';
+});
+barEl.addEventListener('click', (e) => {
+  if (!audio.duration || !isFinite(audio.duration)) return;
+  const rect = barEl.getBoundingClientRect();
+  const klikX = e.clientX - rect.left;
+  const persen = Math.min(Math.max(klikX / rect.width, 0), 1);
+  audio.currentTime = persen * audio.duration;
+});
+
+/* ============ TOMBOL WHATSAPP ============ */
+const NOMOR_WA = '6288286759597';
+function bukaWhatsApp() {
+  const pesan = encodeURIComponent(
+    'Ya, aku Annisa Savira. Aku telah menerima kamu jadi pacar aku. ' +
+    'Aku juga sudah dengar musik yang kamu buat buat aku, dan aku suka banget! ' +
+    'Mulai sekarang kita pacaran ya, jangan pernah tinggalin aku, jangan pernah bohongin aku, ' +
+    'dan jangan pernah bikin aku nangis. Aku sayang kamu, kamu harus jaga aku terus. ' +
+    'Aku tunggu ya, kamu harus chat aku sekarang juga! ❤️💕'
+  );
+  window.open('https://wa.me/' + NOMOR_WA + '?text=' + pesan, '_blank');
+}
+
+const btnMau = document.getElementById('btnMau');
+
+btnMau.addEventListener('click', () => {
+  for (let i = 0; i < 30; i++) setTimeout(buatHati, i * 100);
+  setTimeout(bukaWhatsApp, 400);
+});
+</script>
+</body>
+</html>
